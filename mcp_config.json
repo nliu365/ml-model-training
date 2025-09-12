@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "mcp-server-motherduck": {
+      "command": "mcp-server-motherduck",
+      "args": [
+        "--db-path",
+        "md:",
+        "--motherduck-token",
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im5pbmdsaXUzNjVAZ21haWwuY29tIiwic2Vzc2lvbiI6Im5pbmdsaXUzNjUuZ21haWwuY29tIiwicGF0Ijoia0VWYmFyZVNQTzBQYVp4d0tqSkdCNzdCNzhudUxybTZlakZfWjdSbVBBOCIsInVzZXJJZCI6Ijk4MDUxZjQzLWMxNjEtNDIwYS1hYTZlLTE1NzZmY2Q5Nzc4YiIsImlzcyI6Im1kX3BhdCIsInJlYWRPbmx5IjpmYWxzZSwidG9rZW5UeXBlIjoicmVhZF93cml0ZSIsImlhdCI6MTc1NzM5NDE4MX0.h8H-xSu-Dd5I1y9Xwnrdzhmc0HA8iIE8XyJ9H_00pOI"
+      ]
+    }
+  }
+}

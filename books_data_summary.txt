@@ -1,0 +1,69 @@
+Books Data Summary
+==================
+
+Total Records: 1070
+Columns: ['index', 'Publishing Year', 'Book Name', 'Author', 'language_code', 'Author_Rating', 'Book_average_rating', 'Book_ratings_count', 'genre', 'gross sales', 'publisher revenue', 'sale price', 'sales rank', 'Publisher ', 'units sold']
+
+Data Types:
+index                    int64
+Publishing Year        float64
+Book Name               object
+Author                  object
+language_code           object
+Author_Rating           object
+Book_average_rating    float64
+Book_ratings_count       int64
+genre                   object
+gross sales            float64
+publisher revenue      float64
+sale price             float64
+sales rank               int64
+Publisher               object
+units sold               int64
+dtype: object
+
+Basic Statistics:
+             index  Publishing Year  Book_average_rating  ...   sale price   sales rank    units sold
+count  1070.000000      1069.000000          1070.000000  ...  1070.000000  1070.000000   1070.000000
+mean    534.500000      1971.377923             4.007000  ...     4.869561   611.652336   9676.980374
+std     309.026698       185.080257             0.247244  ...     3.559919   369.849830  15370.571306
+min       0.000000      -560.000000             2.970000  ...     0.990000     1.000000    106.000000
+25%     267.250000      1985.000000             3.850000  ...     1.990000   287.500000    551.250000
+50%     534.500000      2003.000000             4.015000  ...     3.990000   595.500000   3924.000000
+75%     801.750000      2010.000000             4.170000  ...     6.990000   932.500000   5312.250000
+max    1069.000000      2016.000000             4.770000  ...    33.860000  1273.000000  61560.000000
+
+[8 rows x 9 columns]
+
+Missing Values:
+index                   0
+Publishing Year         1
+Book Name              23
+Author                  0
+language_code          53
+Author_Rating           0
+Book_average_rating     0
+Book_ratings_count      0
+genre                   0
+gross sales             0
+publisher revenue       0
+sale price              0
+sales rank              0
+Publisher               0
+units sold              0
+dtype: int64
+
+Sample Data (first 10 rows):
+   index  Publishing Year  ...                      Publisher  units sold
+0      0           1975.0  ...        HarperCollins Publishers       7000
+1      1           1987.0  ...        HarperCollins Publishers       6250
+2      2           2015.0  ...  Amazon Digital Services,  Inc.       5500
+3      3           2008.0  ...             Hachette Book Group       5500
+4      4           2011.0  ...         Penguin Group (USA) LLC       4750
+5      5           2015.0  ...  Amazon Digital Services,  Inc.       4000
+6      6           2011.0  ...        HarperCollins Publishers       3933
+7      7           1994.0  ...             Hachette Book Group       3800
+8      8           2012.0  ...        HarperCollins Publishers       3733
+9      9           1905.0  ...                Random House LLC       3666
+
+[10 rows x 15 columns]
